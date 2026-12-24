@@ -1,6 +1,6 @@
 # ArkSocial para Android: descargas
 
-**Versión actual:** 9.0.1 (compilación 24) <!-- version -->
+**Versión actual:** 9.0.2 (compilación 26) <!-- version -->
 
 Aquí se publica la aplicación ArkSocial (Arkhe Industries). Este repositorio contiene
 solo las descargas.
